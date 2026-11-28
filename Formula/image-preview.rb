@@ -1,25 +1,25 @@
 class ImagePreview < Formula
   desc "Render low-fidelity image previews in the terminal using ANSI colors."
   homepage "https://github.com/rm-hull/image-preview"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.1/image-preview-aarch64-apple-darwin.tar.xz"
-      sha256 "500fb51ab263f41a06d457712d768eca1b179b36b7d48fc8c2e5a3a9d91c650e"
+      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.2/image-preview-aarch64-apple-darwin.tar.xz"
+      sha256 "730c920c35b2818abca5540ca4cb7459291d67d58ab01b54fed913bfda999056"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.1/image-preview-x86_64-apple-darwin.tar.xz"
-      sha256 "984c06de93bb60ee0f8a25fdfd9a879f3c79c4b1f8152796bc0788141aa640fe"
+      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.2/image-preview-x86_64-apple-darwin.tar.xz"
+      sha256 "4ab3369b831f9411abbdd721d29b52ca12fa8113d0bc859001c72260e49328b1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.1/image-preview-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "13a7cb48188c759bbfc7598a8b03ca2cf1cf103bbb1a7b22b1b0aac11b3ba999"
+      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.2/image-preview-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c9a7b7310035678fc8a846efb68bb513d5f9689185d3ee4574001a6f437bc346"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.1/image-preview-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b2ed589cea7ab43dbbaebd133fa57909d04920662d075935a518899783db0f39"
+      url "https://github.com/rm-hull/image-preview/releases/download/v0.1.2/image-preview-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6ec43b35ea61296c7317a680726afdd1aeb22e40c375e77f48d1c1b5a02560a7"
     end
   end
   license "MIT"
